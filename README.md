@@ -1,11 +1,11 @@
 ## Hi! I'm pontago 👋
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C546%20hrs%2029%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C548%20hrs%2021%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-992%20hrs%2036%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-995%20hrs%2024%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-20.11%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-20.16%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -22,10 +22,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                11331 commits       ██████░░░░░░░░░░░░░░░░░░░   22.51 % 
-🌆 Daytime                12873 commits       ██████░░░░░░░░░░░░░░░░░░░   25.58 % 
-🌃 Evening                12786 commits       ██████░░░░░░░░░░░░░░░░░░░   25.40 % 
-🌙 Night                  13340 commits       ███████░░░░░░░░░░░░░░░░░░   26.51 % 
+🌞 Morning                11353 commits       ██████░░░░░░░░░░░░░░░░░░░   22.50 % 
+🌆 Daytime                12935 commits       ██████░░░░░░░░░░░░░░░░░░░   25.63 % 
+🌃 Evening                12820 commits       ██████░░░░░░░░░░░░░░░░░░░   25.41 % 
+🌙 Night                  13351 commits       ███████░░░░░░░░░░░░░░░░░░   26.46 % 
 ```
 
 
@@ -35,46 +35,46 @@
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-TypeScript               21 hrs 20 mins      ██████████░░░░░░░░░░░░░░░   40.70 % 
-Markdown                 14 hrs 15 mins      ███████░░░░░░░░░░░░░░░░░░   27.20 % 
-Other                    8 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
-JSON                     2 hrs 52 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.48 % 
-Astro                    1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
+TypeScript               16 hrs 6 mins       █████████░░░░░░░░░░░░░░░░   34.79 % 
+Markdown                 14 hrs 29 mins      ████████░░░░░░░░░░░░░░░░░   31.29 % 
+Other                    7 hrs 45 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.77 % 
+JSON                     2 hrs 34 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
+Astro                    1 hr 57 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
 
 🔥 Editors: 
-Claude Code              36 hrs 49 mins      ██████████████████░░░░░░░   70.25 % 
-Codex Vscode             11 hrs 59 mins      ██████░░░░░░░░░░░░░░░░░░░   22.89 % 
-VS Code                  2 hrs 57 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
-Codex CLI                30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
-Android Studio           3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+Claude Code              33 hrs 41 mins      ██████████████████░░░░░░░   72.80 % 
+Codex Vscode             9 hrs 51 mins       █████░░░░░░░░░░░░░░░░░░░░   21.30 % 
+VS Code                  2 hrs 22 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.12 % 
+Codex CLI                17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 % 
+Android Studio           3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
 
 💻 Operating System: 
-Mac                      52 hrs 24 mins      █████████████████████████   100.00 % 
+Mac                      46 hrs 16 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 50 hrs 45 mins (96.85%)
+⏱ AI Coding Time: 44 hrs 54 mins (97.03%)
 
-✍️ 54,826 lines written by AI, 19 lines written by hand (99.97% AI-written)
+✍️ 52,385 lines written by AI, 15 lines written by hand (99.97% AI-written)
 
-🔤 30,992,292 Input Tokens, 5,462,704 Output Tokens
+🔤 27,501,402 Input Tokens, 4,970,007 Output Tokens
 
-💵 $637.88 Estimated AI Cost This Week
+💵 $581.22 Estimated AI Cost This Week
 
-🧠 143 AI Sessions, 890 AI Prompts
+🧠 146 AI Sessions, 830 AI Prompts
 
-Opus                     56,894 lines        ████████████████████████░   97.66 % 
-GPT                      976 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
-Claude                   388 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
+Opus                     58,442 lines        █████████████████████████   98.17 % 
+GPT                      749 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+Claude                   342 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.97% of written lines came from AI
-📚 Verbose Prompter — average 1,787 characters per prompt
+📚 Verbose Prompter — average 1,866 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.05% of changed lines were hand-edited
+🚀 High AI Trust — 0.03% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C** 
@@ -94,5 +94,5 @@ Swift                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/pontago/pontago/main/assets/bar_graph.png)
 
 
- Last Updated on 16/12/2026 08:54:19 UTC
+ Last Updated on 17/12/2026 00:31:00 UTC
 <!--END_SECTION:waka-->
