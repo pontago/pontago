@@ -11,19 +11,19 @@
 
 > 📦 1.1 MB Used in GitHub's Storage 
  > 
-> 🏆 3,620 Contributions in the Year 2026
+> 🏆 3,621 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
 > 📜 57 Public Repositories 
  > 
-> 🔑 9 Private Repositories 
+> 🔑 10 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
 🌞 Morning                11447 commits       ██████░░░░░░░░░░░░░░░░░░░   22.13 % 
-🌆 Daytime                13248 commits       ██████░░░░░░░░░░░░░░░░░░░   25.61 % 
+🌆 Daytime                13249 commits       ██████░░░░░░░░░░░░░░░░░░░   25.61 % 
 🌃 Evening                13139 commits       ██████░░░░░░░░░░░░░░░░░░░   25.40 % 
 🌙 Night                  13901 commits       ███████░░░░░░░░░░░░░░░░░░   26.87 % 
 ```
@@ -35,47 +35,47 @@
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Markdown                 11 hrs 15 mins      ██████████░░░░░░░░░░░░░░░   39.36 % 
-Other                    6 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   23.15 % 
-TypeScript               6 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   21.51 % 
-Python                   1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
-Dart                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
+Markdown                 12 hrs 46 mins      ███████████░░░░░░░░░░░░░░   42.35 % 
+Other                    7 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   23.28 % 
+TypeScript               4 hrs 39 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.45 % 
+Python                   1 hr 46 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.91 % 
+JavaScript               55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.04 % 
 
 🔥 Editors: 
-Claude Code              20 hrs 3 mins       ██████████████████░░░░░░░   70.12 % 
-Codex Vscode             6 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   22.81 % 
-VS Code                  54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
-Opencode Cli             27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.58 % 
-Neovim                   17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
+Claude Code              20 hrs 29 mins      █████████████████░░░░░░░░   67.96 % 
+Codex Vscode             6 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   21.60 % 
+Neovim                   1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
+Opencode Cli             27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
+VS Code                  25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
 
 💻 Operating System: 
-Mac                      28 hrs 35 mins      █████████████████████████   100.00 % 
+Mac                      30 hrs 9 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 2 mins (98.08%)
+⏱ AI Coding Time: 29 hrs 47 mins (98.79%)
 
-✍️ 29,294 lines written by AI, 9 lines written by hand (99.97% AI-written)
+✍️ 25,536 lines written by AI, 4 lines written by hand (99.98% AI-written)
 
-🔤 15,814,277 Input Tokens, 3,484,043 Output Tokens
+🔤 14,806,781 Input Tokens, 3,441,887 Output Tokens
 
-💵 $383.75 Estimated AI Cost This Week
+💵 $335.83 Estimated AI Cost This Week
 
-🧠 120 AI Sessions, 491 AI Prompts
+🧠 125 AI Sessions, 521 AI Prompts
 
-Opus                     37,106 lines        █████████████████████████   99.74 % 
-Claude                   81 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
-GPT                      17 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Opus                     26,201 lines        █████████████████████████   99.27 % 
+GPT                      134 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
+Claude                   58 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.97% of written lines came from AI
-📚 Verbose Prompter — average 1,953 characters per prompt
+🤖 AI-Driven — 99.98% of written lines came from AI
+📚 Verbose Prompter — average 1,882 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.03% of changed lines were hand-edited
+🚀 High AI Trust — 0.02% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C** 
@@ -95,5 +95,5 @@ Swift                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/pontago/pontago/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 21:38:07 UTC
+ Last Updated on 20/12/2026 21:55:12 UTC
 <!--END_SECTION:waka-->
