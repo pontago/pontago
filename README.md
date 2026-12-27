@@ -1,9 +1,9 @@
 ## Hi! I'm pontago 👋
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C605%20hrs%2015%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C611%20hrs%2017%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C064%20hrs%205%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C071%20hrs%203%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-35.38%20million%20lines%20of%20code-blue?style=flat)
 
@@ -35,45 +35,45 @@
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Markdown                 30 hrs 3 mins       ████████████░░░░░░░░░░░░░   49.39 % 
-Other                    9 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.09 % 
-TypeScript               8 hrs 30 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
-Python                   4 hrs 53 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 % 
-gitconfig                1 hr 28 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
+Markdown                 28 hrs 22 mins      █████████████░░░░░░░░░░░░   51.08 % 
+TypeScript               8 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
+Other                    7 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.54 % 
+Python                   4 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.77 % 
+gitconfig                1 hr 28 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
 
 🔥 Editors: 
-Claude Code              41 hrs 10 mins      █████████████████░░░░░░░░   67.64 % 
-Codex Vscode             8 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
-Neovim                   7 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
-Opencode Cli             3 hrs 30 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
-VS Code                  24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
+Claude Code              40 hrs 4 mins       ██████████████████░░░░░░░   72.14 % 
+Codex Vscode             5 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
+Neovim                   5 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
+Opencode Cli             3 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
+VS Code                  24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
 
 💻 Operating System: 
-Mac                      60 hrs 52 mins      █████████████████████████   100.00 % 
+Mac                      55 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 60 hrs 35 mins (99.55%)
+⏱ AI Coding Time: 55 hrs 22 mins (99.68%)
 
-✍️ 19,215 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 18,649 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 23,662,642 Input Tokens, 7,856,697 Output Tokens
+🔤 22,170,790 Input Tokens, 7,586,956 Output Tokens
 
-💵 $1441.23 Estimated AI Cost This Week
+💵 $1391.68 Estimated AI Cost This Week
 
-🧠 190 AI Sessions, 833 AI Prompts
+🧠 178 AI Sessions, 740 AI Prompts
 
-Opus                     20,189 lines        ████████████████████████░   96.68 % 
-Claude                   458 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
-GPT                      235 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
+Opus                     19,653 lines        ████████████████████████░   97.21 % 
+Claude                   458 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+GPT                      107 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,094 characters per prompt
+📚 Verbose Prompter — average 2,223 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.18% of changed lines were hand-edited
 ```
@@ -95,5 +95,5 @@ Swift                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/pontago/pontago/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 22:20:49 UTC
+ Last Updated on 27/12/2026 22:42:34 UTC
 <!--END_SECTION:waka-->
